@@ -17,7 +17,7 @@ h1. インストール
 ** 「ファイル > コピーを作成」でスプレッドシートをコピーしてください（名前は任意）
 # Google Apps Scriptを上記のスプレッドシートにインストール
 ## "backlog-template-issue-gas-product.js":http://github.com/ikikko/backlog-template-issue-gas/blob/master/backlog-template-issue-gas-product.js の中身をコピーします
-## 「ツール > スクリプト > スクリプトエディタ」を開き、先ほどコピーした内容をペーストします
+## 上記でコピーしたスプレッドシートのメニューから「ツール > スクリプト > スクリプトエディタ」を開き、先ほどコピーした内容をペーストします
 ## ペースト後、スクリプトを保存してください（名前・説明は任意）
 
 

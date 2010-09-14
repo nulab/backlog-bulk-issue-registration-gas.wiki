@@ -15,10 +15,6 @@ h1. インストール
 # テンプレートとなるスプレッドシートを準備
 ** テンプレートのスプレッドシート： "Backlog Template Issue for Google Apps Script":https://spreadsheets0.google.com/ccc?key=tLvqTR4kJcvoe9tXUUnjm6A&hl=ja
 ** 「ファイル > コピーを作成」でスプレッドシートをコピーしてください（名前は任意）
-# Google Apps Scriptを上記のスプレッドシートにインストール
-## "backlog-template-issue-gas-product.js":http://github.com/ikikko/backlog-template-issue-gas/blob/master/backlog-template-issue-gas-product.js の中身をコピーします
-## 上記でコピーしたスプレッドシートのメニューから「ツール > スクリプト > スクリプトエディタ」を開き、先ほどコピーした内容をペーストします
-## ペースト後、スクリプトを保存してください（名前・説明は任意）
 
 
 
@@ -28,7 +24,7 @@ h1. 実行方法
 
 !https://cacoo.com/diagrams/jv257uekYrdc9Uep-61A88.png!
 
-下記のような承認画面が出ることがあるかもしれませんが、こちらは”OK”を押して続行してください。
+下記のような承認画面が出ることがあるかもしれませんが、こちらは”OK”を押して続行後、再度課題一括登録を実行してみてください。
 
 !https://cacoo.com/diagrams/jv257uekYrdc9Uep-D9EC2.png!
 

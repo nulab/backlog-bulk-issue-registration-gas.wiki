@@ -11,9 +11,9 @@ h1. 概要
 
 
 h1. インストール
-
-下記のスプレッドシートをコピーしてください。
-* "https://spreadsheets0.google.com/ccc?key=tLvqTR4kJcvoe9tXUUnjm6A&hl=ja":https://spreadsheets0.google.com/ccc?key=tLvqTR4kJcvoe9tXUUnjm6A&hl=ja
+テンプレートとなるスプレッドシートを準備
+* テンプレートのスプレッドシート： "Backlog Template Issue for Google Apps Script":https://spreadsheets0.google.com/ccc?key=tLvqTR4kJcvoe9tXUUnjm6A&hl=ja
+* メニューの「ファイル > コピーを作成」でスプレッドシートをコピーしてください（名前は任意）
 
 
 

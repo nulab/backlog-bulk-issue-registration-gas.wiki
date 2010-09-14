@@ -8,33 +8,36 @@ h1. 概要
 
 
 
-h1. インストール
+h1. 事前準備
 
-* テンプレートとなる "スプレッドシート":http://spreadsheets.google.com/ccc?key=0Ajq41fTDA49TdDVIUlRTeldUV2dVNFdBbTNONmtYZ3c&hl=ja を準備
+* テンプレートとなる "スプレッドシート":https://spreadsheets0.google.com/ccc?key=tLvqTR4kJcvoe9tXUUnjm6A&hl=ja を準備
 ** デモ用途ならばこのまま使用できますし、各自でカスタマイズしたい場合は「ファイル > コピーを作成」でコピーしてそちらを編集してください[1]
 
-!https://cacoo.com/diagrams/TB4Vx7ApSi7DYNbg-EA989.png!
+!https://cacoo.com/diagrams/jv257uekYrdc9Uep-169AF.png!
 
 fn1. デモ用Googleドキュメントは公開設定はしていますが、編集権限は私にしか与えていません。
 
 h1. 実行方法
 
-上記でダウンロードしたプログラムを起動すると、以下の画面が現れます。依存ライブラリも含んだ形でJarパッケージ化しているので、ダブルクリックで起動できます。
+スプレッドシートのメニューバーの一番右に、「Backlog > 課題一括登録」というメニューが追加されているかと思います。こちらをクリックしてください。
 
-!https://cacoo.com/diagrams/TB4Vx7ApSi7DYNbg-B9969.png!
+!https://cacoo.com/diagrams/jv257uekYrdc9Uep-61A88.png!
 
-# 「GoogleアカウントのID」を入力します
-# 「Googleアカウントのパスワード」を入力します
-# 「GoogleドキュメントのテンプレートのURL」を入力します
-**  デフォルトでは、上記のデモ用GoogleドキュメントのURLが入力されています
-** デモ用のGoogleドキュメントをコピーした人は、適宜そのURLに置換してください
-# 「BacklogのスペースID」を入力します
-# 「BacklogのユーザID」を入力します
-# 「Backlogのパスワード」を入力します
-# 「登録対象となるBacklogのプロジェクト名」を入力します
-# GoogleドキュメントからBacklogへ、一括登録します
-# 入力フォームをクリアします
-# 入力結果・エラー結果が表示されます
+下記のような承認画面が出ることがあるかもしれませんが、こちらは”OK”を押して続行してください。
+
+!https://cacoo.com/diagrams/jv257uekYrdc9Uep-D9EC2.png!
+
+下記のような入力ダイアログが表示されますので、順に必要な情報を入力してください。
+# BacklogのスペースID
+# BacklogのユーザID
+# Backlogのパスワード[1]
+# 登録対象となるBacklogのプロジェクト名
+
+fn1. 「*」でマスクされずに平文で表示されます。一応、周囲に注意して入力してください。
+
+!https://cacoo.com/diagrams/jv257uekYrdc9Uep-9BBC8.png!
+
+
 
 ※：検証用のBacklogアカウントを持っていない人は、下記ユーザ情報を使えば "Backlogデモプロジェクト":https://demo.backlog.jp/ にて試すことはできます。が、あまりに皆がやるとよろしくないので、できれば各個人のところで試してください。
 

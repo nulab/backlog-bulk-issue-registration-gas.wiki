@@ -6,16 +6,21 @@ h1. 概要
 * 初期プロジェクト立ち上げ時に、定型のタスクを登録する必要があるとき
 * （運用・保守時など）定期的に同じタスクを行わなければならないとき
 
-
-
-h1. 事前準備
-
-* テンプレートとなる "スプレッドシート":https://spreadsheets0.google.com/ccc?key=tLvqTR4kJcvoe9tXUUnjm6A&hl=ja を準備
-** 「ファイル > コピーを作成」でコピーしてそちらを編集してください[1]
-
 !https://cacoo.com/diagrams/jv257uekYrdc9Uep-169AF.png!
 
-fn1. デモ用Googleドキュメントは公開設定はしていますが、編集権限は私にしか与えていません。また、デモ用だとカスタムメニューが表示されず、スクリプトが実行できません。
+
+
+h1. インストール
+
+# テンプレートとなるスプレッドシートを準備
+** テンプレートのスプレッドシート： "Backlog Template Issue for Google Apps Script":https://spreadsheets0.google.com/ccc?key=tLvqTR4kJcvoe9tXUUnjm6A&hl=ja
+** 「ファイル > コピーを作成」でスプレッドシートをコピーしてください（名前は任意）
+# Google Apps Scriptを上記のスプレッドシートにインストール
+## "backlog-template-issue-gas-product.js":http://github.com/ikikko/backlog-template-issue-gas/blob/master/backlog-template-issue-gas-product.js の中身をコピーします
+## 「ツール > スクリプト > スクリプトエディタ」を開き、先ほどコピーした内容をペーストします
+## ペースト後、スクリプトを保存してください（名前・説明は任意）
+
+
 
 h1. 実行方法
 
@@ -27,10 +32,10 @@ h1. 実行方法
 
 !https://cacoo.com/diagrams/jv257uekYrdc9Uep-D9EC2.png!
 
-下記のような入力ダイアログが表示されますので、順に必要な情報を入力してください。[2]
+下記のような入力ダイアログが表示されますので、順に必要な情報を入力してください。[1]
 # BacklogのスペースID
 # BacklogのユーザID
-# Backlogのパスワード[3]
+# Backlogのパスワード[2]
 # 登録対象となるBacklogのプロジェクト名
 
 !https://cacoo.com/diagrams/jv257uekYrdc9Uep-9BBC8.png!
@@ -39,9 +44,9 @@ h1. 実行方法
 
 !https://cacoo.com/diagrams/jv257uekYrdc9Uep-5C111.png!
 
-fn2. スクリプト起動時に画面右下に「スクリプト実行中 / スクリプト完了 createIssues」といったメッセージが表示されますが、無視してください。
+fn1. スクリプト起動時に画面右下に「スクリプト実行中 / スクリプト完了 createIssues」といったメッセージが表示されますが、無視してください。
 
-fn3. パスワードも、「*」でマスクされずに平文で表示されます。一応、周囲に注意して入力してください。
+fn2. パスワードも、「*」でマスクされずに平文で表示されます。一応、周囲に注意して入力してください。
 
 
 h2. 検証用Backlogプロジェクト

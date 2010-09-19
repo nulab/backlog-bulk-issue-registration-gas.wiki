@@ -12,9 +12,8 @@ h1. 概要
 
 h1. インストール
 
-テンプレートとなるスプレッドシートを準備します。
-* テンプレートのスプレッドシート： "Backlog Template Issue for Google Apps Script":https://spreadsheets0.google.com/ccc?key=tLvqTR4kJcvoe9tXUUnjm6A&hl=ja
-* メニューの「ファイル > コピーを作成」でスプレッドシートをコピーしてください（名前は任意）
+テンプレートとなるスプレッドシートを準備します。下記リンクをクリックして、スプレッドシートをコピーしてください。
+* https://spreadsheets.google.com/ccc?key=0Ajq41fTDA49TdEx2cVRSNGtKY3ZvZTl0WFVVbmptNkE&newcopy
 
 
 
@@ -28,21 +27,18 @@ h1. 実行方法
 
 !https://cacoo.com/diagrams/jv257uekYrdc9Uep-D9EC2.png!
 
-下記のような入力ダイアログが表示されますので、順に必要な情報を入力してください。[1]
+下記のような入力ダイアログが表示されますので、順に必要な情報を入力してください。2回目以降の実行時には、前回入力した情報がセットされた状態で表示されます。
 # BacklogのスペースID
 # BacklogのユーザID
-# Backlogのパスワード[2]
+# Backlogのパスワード
 # 登録対象となるBacklogのプロジェクト名
 
-!https://cacoo.com/diagrams/jv257uekYrdc9Uep-9BBC8.png!
+!https://cacoo.com/diagrams/jv257uekYrdc9Uep-03406.png!
 
 上記情報を全て入力すると、一括登録処理が実行されます。登録処理実行時に、結果出力用のシートが新規作成され自動的にそのシートに遷移します。このシートで、一括登録された課題の（キー・件名）を一覧で確認することができます。
 
 !https://cacoo.com/diagrams/jv257uekYrdc9Uep-5C111.png!
 
-fn1. スクリプト起動時に画面右下に「スクリプト実行中 / スクリプト完了 createIssues」といったメッセージが表示されますが、無視してください。
-
-fn2. パスワードも、「*」でマスクされずに平文で表示されます。一応、周囲に注意して入力してください。
 
 
 h2. 検証用Backlogプロジェクト

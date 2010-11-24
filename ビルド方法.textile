@@ -1,0 +1,5 @@
+h1. ビルド方法
+
+下記のファイルの中身をコピーして、スクリプトエディタに貼り付けてください。（backlog-template-issue-gas.jsの内部でmimic-gas.jsを使用しているので、両方とも必要です）
+* [[https://github.com/ikikko/backlog-template-issue-gas/blob/master/backlog-template-issue-gas.js]]
+* [[https://github.com/ikikko/Mimic-for-Google-Apps-Script/blob/master/mimic-gas.js]]

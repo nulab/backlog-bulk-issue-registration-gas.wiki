@@ -14,6 +14,7 @@ h1. インストール
 
 テンプレートとなるスプレッドシートを準備します。下記リンクをクリックして、スプレッドシートをコピーしてください。
 * [[https://spreadsheets.google.com/ccc?key=0Ajq41fTDA49TdEx2cVRSNGtKY3ZvZTl0WFVVbmptNkE&newcopy]]
+* Googleにログインしていない場合、コピー時にエラーとなる場合があります。その際は、ログインしてから再度お試しください。
 
 
 

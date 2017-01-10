@@ -32,7 +32,7 @@ h1. 実行方法
 # BacklogのスペースID
 # BacklogのユーザID
 # Backlogのパスワード
-# 登録対象となるBacklogのプロジェクト名
+# 登録対象となるBacklogのプロジェクトキー
 
 !https://cacoo.com/diagrams/jv257uekYrdc9Uep-03406.png!
 

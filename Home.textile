@@ -49,4 +49,4 @@ h2. 検証用Backlogプロジェクト
 * スペースID：demo
 * ユーザID：demo
 * パスワード：demo
-* プロジェクト名：STWK
+* プロジェクトキー：STWK

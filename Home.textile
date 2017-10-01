@@ -13,7 +13,7 @@ h1. 概要
 h1. インストール
 
 テンプレートとなるスプレッドシートを準備します。下記リンクをクリックして、スプレッドシートをコピーしてください。
-* [[https://docs.google.com/spreadsheet/ccc?key=0Ajq41fTDA49TdDZZbGU1cU1Lc05TaHZwZGVWMHR5Ync&newcopy]]
+* [[https://docs.google.com/spreadsheets/d/1ZpLreHZUxen_pMtZFV0tAkpYTDcGgw6zj5Rf2QdLvMQ/copy]]
 * Googleにログインしていない場合、コピー時にエラーとなる場合があります。その際は、ログインして少し時間を置いてから再度お試しください。
 
 
@@ -46,7 +46,6 @@ h2. 検証用Backlogプロジェクト
 
 検証用のBacklogアカウントを持っていない人は、下記ユーザ情報を使えば "Backlogデモプロジェクト":https://demo.backlog.jp/ にて試すことができます。
 
-* スペースID：demo
-* ユーザID：demo
-* パスワード：demo
+* スペースID："demo".backlog."jp"
+* APIキー：ShMb0ao0AQuwzysKGEvLu9kZ96UczRSUufi9dXVFTKAtIY4ODiljBnYs9SBBb1bj
 * プロジェクトキー：STWK

@@ -30,11 +30,10 @@ h1. 実行方法
 
 下記のような入力ダイアログが表示されますので、順に必要な情報を入力してください。2回目以降の実行時には、前回入力した情報がセットされた状態で表示されます。
 # BacklogのスペースID
-# BacklogのユーザID
-# Backlogのパスワード
+# "BacklogのAPIキー":https://www.backlog.jp/help/usersguide/personal-settings/userguide2378.html
 # 登録対象となるBacklogのプロジェクトキー
 
-!https://cacoo.com/diagrams/jv257uekYrdc9Uep-03406.png!
+!https://cacoo.com/diagrams/jv257uekYrdc9Uep-3B5EF.png!
 
 上記情報を全て入力すると、一括登録処理が実行されます。登録処理実行時に、結果出力用のシートが新規作成され自動的にそのシートに遷移します。このシートで、一括登録された課題の（キー・件名）を一覧で確認することができます。
 

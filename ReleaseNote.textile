@@ -1,5 +1,8 @@
 h1. リリースノート
 
+* 2.0.0
+** API V2に移植/backlog.comへの対応 ("#4":https://github.com/ikikko/backlog-template-issue-gas/pull/4)
+
 * 1.2.0
 ** 親課題を指定する列を追加
 

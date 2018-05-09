@@ -13,7 +13,7 @@ h1. 概要
 h1. インストール
 
 テンプレートとなるスプレッドシートを準備します。下記リンクをクリックして、スプレッドシートをコピーしてください。
-* [[https://docs.google.com/spreadsheets/d/1ZpLreHZUxen_pMtZFV0tAkpYTDcGgw6zj5Rf2QdLvMQ/copy]]
+* [[https://docs.google.com/spreadsheets/d/14AckKw4Mm7OAmWzv-D_o7AYAWyOVvNBKk_kL1LYeGPw/copy]]
 * Googleにログインしていない場合、コピー時にエラーとなる場合があります。その際は、ログインして少し時間を置いてから再度お試しください。
 
 h1. 入力項目について

@@ -1,4 +1,0 @@
-h1. ビルド方法
-
-下記のファイルの中身をコピーして、スクリプトエディタに貼り付けてください。
-* [[https://github.com/ikikko/backlog-template-issue-gas/blob/master/backlog-template-issue-gas.js]]
